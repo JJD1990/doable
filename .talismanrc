@@ -1,0 +1,28 @@
+fileignoreconfig:
+- filename: .kamal/hooks/pre-deploy.sample
+  checksum: bd6a1b02cc0e85b1dcba297d551acdbf44510b3408081e9b73635ec8703c29ca
+- filename: .kamal/secrets
+  checksum: d8099d69cfb5ba0ab470b3b6c843237ac6cfa8e7e37b6b386ab3a304b764fbc0
+- filename: Dockerfile
+  checksum: 6f97bc36e47f042b73bee344e2058ae8413414966efeb9b50db4604efab6e930
+- filename: Gemfile
+  checksum: 780bf5af9bc5d04e2da897f1e2f1c2d5f640186d0ac45aabb10c399e81051f5d
+- filename: config/credentials.yml.enc
+  checksum: fc795f18a438bcdccc2a32433ba21deecb84672a6e3d18de36e52b092b8a2dc7
+- filename: config/database.yml
+  checksum: a724aac47f8b09a0b644d2b2727a65c0ee46881fcbf424bd5a76b17ad6b9abd3
+- filename: config/environment.rb
+  checksum: d0c1b7ce8bcba5fd87145cbd81982f3ae77f7d653e47c8e1db807cfeb29d0267
+- filename: config/environments/production.rb
+  checksum: b7c1501f4a22d5d22b2da6b3ed90f581f84897a2e92a32274d429de132edbd9e
+- filename: config/initializers/filter_parameter_logging.rb
+  checksum: fe4c9ef459a11fedaae40306098611eee1ad66307476815f17ec4925ed98d46a
+- filename: config/storage.yml
+  checksum: 9bc94b1f2e214e78b41179a56ebeb546e469ec8f0ce3f507006678fcba89f02e
+- filename: db/cache_schema.rb
+  checksum: 287e824beb6562ac878aa251700a48fd5fd3d3641d58b77fa24d9084afb1afff
+- filename: db/queue_schema.rb
+  checksum: 0d2fa2911c04004d6690dfe90e702abb8f2290617a1ab1c17fe5e0779490c785
+- filename: db/schema.rb
+  checksum: d8876e7be82b3916002fcb45a74d7af286949c49a3f75eb6ec8be70b98ccfb81
+version: "1.0"
